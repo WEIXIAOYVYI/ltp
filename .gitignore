@@ -61,5 +61,8 @@ logfile.*
 compile_flags.txt
 compile_commands.json
 
+# mm 模块静态编译产物
+/output/
+
 # added by scripts/checkpatch.pl
 .checkpatch-camelcase.*

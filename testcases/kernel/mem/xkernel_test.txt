@@ -1,0 +1,60 @@
+# cpuset
+numa 不支持
+
+# hugetlb
+hugetlbfs 不支持
+
+# ksm
+ksm 不支持
+
+# mem
+02 pass
+
+# mmapstress
+
+## corruption
+01 pass
+
+## stress
+09 10 pass
+01 02 03 04 05 07 内核问题
+06 接口层问题
+08 架构不支持
+
+# mtest01
+内核问题
+
+# mtest05
+内核问题
+
+# mtest06
+内核问题
+
+# mtest07
+内核问题
+
+# oom
+目前不支持
+
+# page
+pass
+
+# shmt
+内核问题
+
+# swapping
+接口层问题
+
+# thp   
+内核/接口层问题
+
+# tunable
+接口层问题
+
+# vma
+01 pass
+02 03 04 接口层问题
+05 内核问题（段错误）
+
+# vmtests
+pass
